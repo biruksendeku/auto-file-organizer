@@ -41,6 +41,14 @@ For a regular start without the development watcher, use `npm start`.
 Open [http://localhost:8000/organize](http://localhost:8000/organize) to use the
 upload form. If you change `PORT`, use that port in the URL.
 
+## Tests
+
+Run the test suite locally with:
+
+```sh
+npm test
+```
+
 ## Upload endpoint
 
 `POST /organize` accepts a `multipart/form-data` request with one file in the

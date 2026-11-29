@@ -2,8 +2,10 @@ import "dotenv/config";
 
 import app from "./src/app.js";
 
-app.listen(process.env.PORT, () => {
+const port = process.env.PORT || 8000;
+
+app.listen(port, () => {
   console.log(
-    `${process.env.NODE_ENV} server started on port ${process.env.PORT}...`,
+    `${process.env.NODE_ENV || "development"} server started on port ${port}...`,
   );
 });
