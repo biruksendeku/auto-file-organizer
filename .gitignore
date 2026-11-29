@@ -2,5 +2,6 @@ node_modules/
 npm-debug.log*
 .npm
 .env
+!.env.example
 dump.rdb
 uploads/
